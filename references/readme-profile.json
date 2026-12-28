@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 222｜Architectural Type Installation: geometrises a photo's subject into a small, isolated typographic landmark built from lines, frames, columns, blocks and colour fields, where a few words drawn from the photo are stretched, compressed, split, stacked vertically or set into the frame as the structure itself, in a compact, sharp geometric typeface, on warm white with generous negative space. The palette is fixed by role rather than taken from the photo: bright orange for structure and letter skeletons, clear cyan for secondary layers, yellow for highlights, a little magenta or hot pink as accents, and black for weight, only slightly adjusted to the photo's colour temperature. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-222 or asks for typography-as-image, architectural lettering or festival-poster type installations from a photo.",
-  "short_description": "建筑化字体图形装置：把照片主体变成一座由文字搭成的小型橙青黄品红几何地标",
+  "short_description": "亮橙大字块·功能分色·艺术节徽章：把照片主体变成一座由文字搭成的小型橙青黄品红几何地标",
   "zh-CN": {
-    "name": "建筑化字体图形装置",
+    "name": "亮橙大字块·功能分色·艺术节徽章",
+    "old_name": "建筑化字体图形装置",
+    "open": "不管是深蓝夜色还是满屏绿颜料，成品都换成亮橙配青蓝。人和景缩在中间，跟几何字拼成一体。",
+    "points": [
+      {
+        "title": "大字把野餐衬成了模型",
+        "text": "五人野餐那张，毯子上的绿瓶和圆盘画得很细小。底下的橙字却比人还粗壮。字块比人还大，五个人倒像摆在底座上的微缩模型。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "身上填满色，头顶空出光",
+        "text": "金光摸头那张，戴冠人伸手按着跪地人的头顶。两人身形涂着实心浓色，头顶空着大片，落着细环和星芒。浓色收在身上，细线才不被吞掉，光晕也立得住。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "几种亮色一起上，凭什么不乱？靠「功能分色」，给每种颜色派好差事。亮橙搭主形和大字，青蓝做辅助，黄色提亮，品红当跳点。写提示词先定分工，再艳也不乱。",
+    "trick_prompt": "浅白大留白底，中央放几何图形与锐利字体拼成的标识；亮橙搭主形与字，青蓝辅助，明黄提亮，少量品红跳点。",
+    "when": "主体聚在一处的照片都能用：围坐野餐、海浪里玩耍的狗，或树下的背影。",
     "tagline": "把照片主体变成一座由文字和几何块搭起来的小型彩色地标。",
     "look": "照片主体被几何化、模块化，变成由线、框、柱、方块和色块组成的小型视觉地标，孤立地放在画面中部附近，四周是大片暖白。文字不是后加的标题，而是结构本身：从照片提炼出的几个字被拉长、压缩、拆开、竖排或嵌进框架，用紧凑锐利的几何字体。颜色有固定分工：橙色撑起结构和字骨，青蓝做辅助层级，黄色提亮边缘，品红或亮粉做少量跳点，黑色压住重心，只按照片的色温微调明暗。",
     "traits": ["字即图形", "建筑化几何", "橙青黄品红", "中心小装置", "大量留白"],
