@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 222｜Architectural Type Installation: geometrises a photo's subject into a small, isolated typographic landmark built from lines, frames, columns, blocks and colour fields, where a few words drawn from the photo are stretched, compressed, split, stacked vertically or set into the frame as the structure itself, in a compact, sharp geometric typeface, on warm white with generous negative space. The palette is fixed by role rather than taken from the photo: bright orange for structure and letter skeletons, clear cyan for secondary layers, yellow for highlights, a little magenta or hot pink as accents, and black for weight, only slightly adjusted to the photo's colour temperature. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-222 or asks for typography-as-image, architectural lettering or festival-poster type installations from a photo.",
+  "skill_description": "XXD Panel 222｜Bright Orange Lettering: geometrises a photo's subject into a small, isolated typographic landmark built from lines, frames, columns, blocks and colour fields, where a few words drawn from the photo are stretched, compressed, split, stacked vertically or set into the frame as the structure itself, in a compact, sharp geometric typeface, on warm white with generous negative space. The palette is fixed by role rather than taken from the photo: bright orange for structure and letter skeletons, clear cyan for secondary layers, yellow for highlights, a little magenta or hot pink as accents, and black for weight, only slightly adjusted to the photo's colour temperature. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-222 or asks for typography-as-image, architectural lettering or festival-poster type installations from a photo.",
   "short_description": "亮橙大字块·功能分色·艺术节徽章：把照片主体变成一座由文字搭成的小型橙青黄品红几何地标",
   "zh-CN": {
     "name": "亮橙大字块·功能分色·艺术节徽章",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Architectural Type Installation",
+    "name": "Bright Orange Lettering · Functional Colours · Festival Badge",
+    "old_name": "Architectural Type Installation",
+    "open": "Whether the original photo is set against a deep blue night or covered in green paint, the finished image switches to bright orange and cyan blue. The people and scenery shrink towards the centre, joined into one with geometric lettering.",
+    "points": [
+      {
+        "title": "Big letters make the picnic look like a model",
+        "text": "In the image of five people picnicking, the green bottle and round plates on the blanket are drawn very small. The orange letters below are chunkier than the people. Because the letters are bigger than the people, the five figures look like miniatures arranged on a base.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "Solid colour on the figures, open space for light above",
+        "text": "In the image of a hand on a head in golden light, a crowned figure reaches out and places a hand on the head of someone kneeling. Both figures are filled with solid, rich colour, while a broad area above their heads is left open, with a fine ring and starburst sitting in the open space above them. Keeping the strong colour on the figures stops it swallowing the fine lines and gives the halo room to hold its shape.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "How do several bright colours work together without turning into a muddle? The trick is “functional colour coding”: give each colour a clear job. Bright orange carries the main shapes and large lettering, cyan blue supports them, yellow brightens selected areas, and magenta makes a small accent. Set the roles in the prompt first, and the colours can stay bold without clashing.",
+    "trick_prompt": "A pale, near-white background with generous empty space; a logo in the centre made from geometric shapes and sharp lettering; bright orange for the main shapes and lettering, cyan blue as support, bright yellow to brighten selected areas, and a small magenta accent.",
+    "when": "This works for photos where the subjects cluster together: people sitting around a picnic, a dog playing in the waves, or figures seen from behind under a tree.",
     "tagline": "Turns the subject of a photo into a small colourful landmark built from letters and geometric blocks.",
     "look": "Your subject is geometrised into modules and becomes a small visual landmark made of lines, frames, columns, blocks and colour fields, standing alone near the middle of the page with wide warm white around it. The text is not a title added afterwards but the structure itself: a few words drawn from the photo are stretched, compressed, split, stacked vertically or set into the frame, in a compact, sharp geometric typeface. The colours have fixed roles: orange carries the structure and the letter skeletons, cyan the secondary layers, yellow lifts the edges, a little magenta or hot pink adds accents and black anchors the weight, with only small shifts in tone to suit the photo.",
     "traits": ["Type as image", "Architectural geometry", "Orange, cyan, yellow, magenta", "Small central installation", "Generous white space"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "建築的タイポグラフィ装置",
-    "tagline": "写真の主役を、文字と幾何ブロックで組み上げた小さなカラフルなランドマークにします。",
+    "name": "オレンジの大文字・機能別の色分け・芸術祭のエンブレム",
+    "old_name": "建築的タイポグラフィ装置",
+    "open": "濃い青色の夜でも、画面いっぱいに広がる緑の絵の具でも、仕上がりは明るいオレンジとシアンの青に変わります。人と風景は中央に小さくまとまり、幾何学的な文字とひとつになります。",
+    "points": [
+      {
+        "title": "大きな文字がピクニックを模型に見せる",
+        "text": "5人でピクニックをしている絵では、敷物の上の緑のボトルや丸い皿がとても小さく描かれています。その下のオレンジ色の文字は、人よりも太く見えます。人より大きな文字のかたまりがあるので、5人は台座に並べたミニチュア模型のように見えます。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "体は色で満たし、頭上に光を空ける",
+        "text": "金色の光の中で頭に手を置く絵では、冠をつけた人が手を伸ばし、ひざまずく人の頭頂に手を置いています。2人の体は濃い色で塗りつぶされ、頭上には大きな空間があり、細い輪と星形の光が浮かんでいます。濃い色を体だけに収めると細い線が埋もれず、光の輪もはっきり見えます。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "明るい色をいくつも使っても、どうして散らかった印象にならないのでしょう。答えは「機能別の色分け」。色ごとに役目を決めます。明るいオレンジは主役の形と大きな文字、シアンの青は補助、黄色は部分的に明るさを足し、マゼンタは少量のアクセントに。プロンプトを書くときは、まず色の役目を決めれば、鮮やかでもまとまります。",
+    "trick_prompt": "生成り色の広い余白を持つ背景。中央に、幾何学図形とシャープな書体を組み合わせたマーク。明るいオレンジを主役の形と文字に使い、シアンの青を補助に、明るい黄色で光を足し、少量のマゼンタをアクセントにする。",
+    "when": "主役が1か所に集まった写真なら使えます。輪になって座るピクニック、波の中で遊ぶ犬、木の下にいる後ろ姿などです。",
+    "tagline": "写真の主役を、文字と幾何学的なブロックで組み立てた小さなカラフルなランドマークに変えます。",
     "look": "主役を幾何化、モジュール化し、線、枠、柱、ブロック、色面でできた小さな視覚のランドマークにします。画面の中央付近にぽつんと置かれ、まわりは広い暖かな白です。文字は後から載せる見出しではなく構造そのもので、写真から取った数語を引き伸ばし、圧縮し、分割し、縦に組み、枠にはめ込み、コンパクトで鋭い幾何書体で組みます。色の役割は決まっていて、オレンジが構造と文字の骨格、シアンが補助の層、黄色が縁のハイライト、マゼンタや鮮やかなピンクが少しのアクセント、黒が重心を受け持ちます。写真に合わせて調整するのは明るさと彩度のわずかな差だけです。",
-    "traits": ["文字が図になる", "建築的な幾何", "橙・青・黄・マゼンタ", "中央の小さな装置", "たっぷりの余白"],
+    "traits": ["文字が図形になる", "建築的な幾何学", "オレンジ、シアン、黄色、マゼンタ", "中央の小さな装置", "たっぷりした余白"],
     "good": [
       "構造が明快で幾何化しやすい主役：ビル、橋、塔、扉",
       "文字にできる地名や名前がある写真：駅、劇場、通り、展示館",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "건축적 타이포그래피 설치물",
-    "tagline": "사진의 주인공을 글자와 기하 블록으로 쌓아 올린 작고 다채로운 랜드마크로 바꿉니다.",
+    "name": "선명한 주황 글자 · 기능별 컬러 분리 · 예술 축제 배지",
+    "old_name": "건축적 타이포그래피 설치물",
+    "open": "짙푸른 밤이든 초록 물감으로 가득 찬 화면이든, 완성 그림은 선명한 주황과 시안 블루로 바뀌어요. 사람과 풍경은 가운데 작게 모이고, 기하학적인 글자와 한 덩어리가 돼요.",
+    "points": [
+      {
+        "title": "큰 글자가 소풍을 모형처럼 보여 줘요",
+        "text": "다섯 명이 소풍하는 그림에서는 담요 위의 초록 병과 둥근 접시가 아주 작게 그려져 있어요. 아래의 주황 글자는 사람보다 훨씬 굵고 커요. 글자 덩어리가 사람보다 커서 다섯 명은 받침대 위에 놓인 미니어처 모형처럼 보여요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "몸은 색으로 채우고, 머리 위는 빛의 자리로",
+        "text": "금빛 속에서 머리에 손을 얹는 그림에서는 왕관을 쓴 사람이 손을 뻗어 무릎 꿇은 사람의 정수리를 짚고 있어요. 두 사람의 몸은 짙은 단색으로 채우고 머리 위는 넓게 비워 가는 고리와 별 모양의 광선을 얹었어요. 짙은 색을 몸에 모아 두면 가는 선이 묻히지 않고, 후광도 또렷이 드러나요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "밝은 색을 여러 개 함께 써도 왜 어수선하지 않을까요? '기능별 컬러 분리'로 색마다 맡을 일을 정해 두기 때문이에요. 선명한 주황은 주된 형태와 큰 글자에, 시안 블루는 보조에, 노랑은 빛을 더하는 데, 자홍은 작은 포인트에 써요. 프롬프트를 쓸 때 역할부터 정하면 색이 아무리 선명해도 어수선하지 않아요.",
+    "trick_prompt": "옅은 흰색의 넓은 여백 배경, 중앙에 기하학적 도형과 날카로운 글자로 조합한 로고; 선명한 주황은 주된 형태와 글자에, 시안 블루는 보조로, 밝은 노랑은 빛을 더하는 데, 자홍은 소량의 포인트로 사용.",
+    "when": "사람이나 대상이 한곳에 모인 사진에 두루 쓸 수 있어요. 둘러앉아 소풍하는 장면, 파도 속에서 노는 개, 나무 아래의 뒷모습 같은 사진이요.",
+    "tagline": "사진 속 주인공을 글자와 기하학적 블록으로 쌓아 만든 작고 다채로운 랜드마크로 바꿔요.",
     "look": "주인공을 기하화하고 모듈화하여 선, 프레임, 기둥, 블록, 색면으로 이루어진 작은 시각적 랜드마크로 만듭니다. 화면 중앙 근처에 홀로 서 있고 주변은 넓은 따뜻한 흰색입니다. 글자는 나중에 얹는 제목이 아니라 구조 자체로, 사진에서 뽑은 몇 단어를 늘이고, 압축하고, 쪼개고, 세로로 세우고, 프레임에 끼워 넣으며, 촘촘하고 날카로운 기하 서체로 짭니다. 색은 역할이 정해져 있습니다. 주황은 구조와 글자 뼈대, 청록은 보조 층위, 노랑은 가장자리 강조, 마젠타나 밝은 분홍은 약간의 포인트, 검정은 무게중심을 맡고, 사진에 맞춰서는 명도와 채도만 살짝 조정합니다.",
-    "traits": ["글자가 곧 그림", "건축적 기하", "주황·청록·노랑·마젠타", "중앙의 작은 설치물", "넉넉한 여백"],
+    "traits": ["글자가 곧 이미지", "건축적인 기하학 구성", "주황, 시안, 노랑, 자홍", "중앙의 작은 설치물", "넉넉한 여백"],
     "good": [
       "구조가 뚜렷해 기하화하기 쉬운 주인공: 빌딩, 다리, 탑, 문",
       "글자로 뽑아낼 지명이나 이름이 있는 사진: 기차역, 극장, 거리, 전시관",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "تركيب حروفي معماري",
-    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى معلم صغير ملوّن مبني من الحروف والكتل الهندسية.",
+    "name": "حروف برتقالية كتلية · فصل لوني وظيفي · شارة مهرجان فني",
+    "old_name": "تركيب حروفي معماري",
+    "open": "سواء أكان المشهد ليلاً أزرق داكناً أم مغطّى بالكامل بطلاء أخضر، تحوّل العمل النهائي إلى البرتقالي الساطع والأزرق السماوي. انكمش الأشخاص وعناصر المشهد في الوسط، وامتزجوا بالحروف الهندسية.",
+    "points": [
+      {
+        "title": "الحروف الكبيرة تجعل النزهة تبدو كنموذج",
+        "text": "في صورة نزهة خمسة أشخاص، تبدو الزجاجة الخضراء والأطباق المستديرة على البطانية صغيرة جداً. أما الحروف البرتقالية في الأسفل فأغلظ وأضخم من الأشخاص. وحين تفوق كتل الحروف حجمهم، يبدو الأشخاص الخمسة كأنهم مجسمات مصغرة موضوعة على قاعدة.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "لون يملأ الأجساد وفراغ يترك الضوء فوق الرؤوس",
+        "text": "في صورة اليد على الرأس تحت الضوء الذهبي، يمدّ شخص يرتدي تاجاً يده ويضعها على قمة رأس شخص راكع. مُلئت هيئتا الشخصين بكتل لونية كثيفة، بينما تُركت مساحة واسعة فارغة فوق الرأسين، ورُسمت فيها حلقة رفيعة وأشعة نجمية. حصر اللون الكثيف في الجسد يحمي الخطوط الرفيعة من الاختفاء، ويُبقي الهالة واضحة.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "كيف تجتمع ألوان زاهية عدة من دون فوضى؟ بفضل «الفصل اللوني الوظيفي»: تُخصَّص لكل لون مهمة. يتولى البرتقالي الساطع الأشكال الرئيسية والحروف الكبيرة، ويسانده الأزرق السماوي، ويضيف الأصفر لمسة من الضوء، بينما تعمل لمسة من الأحمر الأرجواني كنقطة لافتة. حدّد توزيع الأدوار في الموجّه أولاً، فتظل الألوان مرتبة مهما اشتد سطوعها.",
+    "trick_prompt": "خلفية فاتحة شبه بيضاء مع مساحة فارغة واسعة؛ في الوسط شعار مؤلف من أشكال هندسية وحروف حادة؛ البرتقالي الساطع للأشكال الرئيسية والحروف، والأزرق السماوي للأجزاء المساندة، والأصفر الزاهي لإضافة الضوء، ولمسات قليلة من الأحمر الأرجواني كنقاط لافتة.",
+    "when": "يناسب صوراً تتجمع عناصرها الرئيسية في موضع واحد: نزهة يجلس فيها الناس حول الطعام، أو كلب يلعب بين الأمواج، أو شخص يُرى من الخلف تحت شجرة.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى معلم صغير ملوّن، مؤلّف من حروف وكتل هندسية.",
     "look": "يُحوَّل العنصر الرئيسي إلى أشكال هندسية ووحدات، فيصير معلماً بصرياً صغيراً من خطوط وإطارات وأعمدة وكتل ومساحات لونية، قائماً وحده قرب منتصف الصفحة ويحيط به أبيض دافئ واسع. النص ليس عنواناً يُضاف لاحقاً بل هو البنية نفسها: كلمات قليلة مستخلصة من الصورة تُمدّ وتُضغط وتُجزّأ وتُرصّ عمودياً أو تُدخل في الإطار، بخط هندسي مضغوط حاد. للألوان أدوار ثابتة: البرتقالي يحمل البنية وهياكل الحروف، والسماوي الطبقات الثانوية، والأصفر يضيء الحواف، وقليل من الماجنتا أو الوردي الزاهي للتأكيد، والأسود لتثبيت الثقل، ولا يتغير مع الصورة إلا شيء يسير من الدرجة والتشبع.",
-    "traits": ["الحرف صورة", "هندسة معمارية", "برتقالي وسماوي وأصفر وماجنتا", "تركيب مركزي صغير", "فراغ أبيض واسع"],
+    "traits": ["الحروف بوصفها أشكالاً", "هندسة بطابع معماري", "البرتقالي والسماوي والأصفر والأحمر الأرجواني", "عنصر صغير في الوسط", "مساحة واسعة فارغة"],
     "good": [
       "عناصر واضحة البنية يسهل تحويلها إلى هندسة: مبنى، جسر، برج، مدخل",
       "صور فيها مكان أو اسم يصلح أن يصير حروفاً: محطة، مسرح، شارع، قاعة معارض",

@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 222｜Architectural Type Installation
+# XXD Panel 222｜Bright Orange Lettering · Functional Colours · Festival Badge
 
 **Turns the subject of a photo into a small colourful landmark built from letters and geometric blocks.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Whether the original photo is set against a deep blue night or covered in green paint, the finished image switches to bright orange and cyan blue. The people and scenery shrink towards the centre, joined into one with geometric lettering.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Big letters make the picnic look like a model"><br><strong>Big letters make the picnic look like a model</strong><br>In the image of five people picnicking, the green bottle and round plates on the blanket are drawn very small. The orange letters below are chunkier than the people. Because the letters are bigger than the people, the five figures look like miniatures arranged on a base.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="Solid colour on the figures, open space for light above"><br><strong>Solid colour on the figures, open space for light above</strong><br>In the image of a hand on a head in golden light, a crowned figure reaches out and places a hand on the head of someone kneeling. Both figures are filled with solid, rich colour, while a broad area above their heads is left open, with a fine ring and starburst sitting in the open space above them. Keeping the strong colour on the figures stops it swallowing the fine lines and gives the halo room to hold its shape.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How do several bright colours work together without turning into a muddle? The trick is “functional colour coding”: give each colour a clear job. Bright orange carries the main shapes and large lettering, cyan blue supports them, yellow brightens selected areas, and magenta makes a small accent. Set the roles in the prompt first, and the colours can stay bold without clashing.
+
+Copy this line:
+
+> A pale, near-white background with generous empty space; a logo in the centre made from geometric shapes and sharp lettering; bright orange for the main shapes and lettering, cyan blue as support, bright yellow to brighten selected areas, and a small magenta accent.
+
+**When to use it:** This works for photos where the subjects cluster together: people sitting around a picnic, a dog playing in the waves, or figures seen from behind under a tree.
+
+**Formerly:** Architectural Type Installation<br>**Keywords:** Type as image · Architectural geometry · Orange, cyan, yellow, magenta · Small central installation · Generous white space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 222 prompt.
 
-- **What it looks like:** Your subject is geometrised into modules and becomes a small visual landmark made of lines, frames, columns, blocks and colour fields, standing alone near the middle of the page with wide warm white around it. The text is not a title added afterwards but the structure itself: a few words drawn from the photo are stretched, compressed, split, stacked vertically or set into the frame, in a compact, sharp geometric typeface. The colours have fixed roles: orange carries the structure and the letter skeletons, cyan the secondary layers, yellow lifts the edges, a little magenta or hot pink adds accents and black anchors the weight, with only small shifts in tone to suit the photo.
-- **Keywords:** Type as image · Architectural geometry · Orange, cyan, yellow, magenta · Small central installation · Generous white space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
